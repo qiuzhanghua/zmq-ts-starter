@@ -1,0 +1,15 @@
+{
+  "name": "zmq-ts-starter",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "zeromq": "^6.1.1"
+  }
+}
